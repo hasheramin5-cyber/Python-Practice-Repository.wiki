@@ -121,6 +121,5 @@ Your support helps motivate continued improvements and the addition of new learn
 
 # 👨‍💻 Author
 
-Made with ❤️ by **Hasher Amin**
+Made by **Hasher Amin**
 Thank you for visiting the Python Practice Repository.
-Happy Coding! 🚀
