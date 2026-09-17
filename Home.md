@@ -1,4 +1,4 @@
-# 🐍 Python Practice Repository Wiki
+# Python Practice Repository Wiki
 
 Welcome to the official documentation for the **Python Practice Repository**.
 
@@ -8,7 +8,7 @@ Whether you're a beginner taking your first steps in Python or an experienced de
 
 ---
 
-# 📖 About This Repository
+# About This Repository
 
 The **Python Practice Repository** is a comprehensive collection of Python practice problems, solutions, coding exercises, notes, and mini-projects covering topics from beginner to advanced.
 
@@ -16,7 +16,7 @@ The primary goal of this project is to encourage learning through hands-on pract
 
 ---
 
-# 🎯 Learning Roadmap
+# Learning Roadmap
 
 Follow this order if you're learning Python from scratch:
 
@@ -43,7 +43,7 @@ Follow this order if you're learning Python from scratch:
 
 ---
 
-# 📚 Repository Contents
+# Repository Contents
 
 This repository includes:
 
@@ -59,7 +59,7 @@ This repository includes:
 
 ---
 
-# 📂 Documentation
+# Documentation
 
 The wiki will continue to expand with detailed explanations for topics including:
 
@@ -79,7 +79,7 @@ The wiki will continue to expand with detailed explanations for topics including
 
 ---
 
-# 💡 Coding Principles
+# Coding Principles
 
 The examples in this repository aim to follow these principles:
 
@@ -92,7 +92,7 @@ The examples in this repository aim to follow these principles:
 
 ---
 
-# 🚀 Who Is This Repository For?
+# Who Is This Repository For?
 
 This repository is suitable for:
 
@@ -105,21 +105,21 @@ This repository is suitable for:
 
 ---
 
-# 🤝 Contributions
+# Contributions
 
 Contributions, suggestions, bug reports, and improvements are always welcome.
 If you find an error or have an idea for improving the repository, feel free to open an issue or submit a pull request.
 
 ---
 
-# ⭐ Support the Project
+# Support the Project
 
 If this repository helps you learn Python, consider giving it a ⭐ on GitHub.
 Your support helps motivate continued improvements and the addition of new learning resources.
 
 ---
 
-# 👨‍💻 Author
+# Author
 
-Made by **Hasher Amin**
+Made by **Hasher Amin** and **Teams**
 Thank you for visiting the Python Practice Repository.
